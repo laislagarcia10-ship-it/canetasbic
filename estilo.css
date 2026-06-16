@@ -1,0 +1,255 @@
+/* ==========================================================================
+   1. RESET E CONFIGURAÇÕES GERAIS
+   ========================================================================== */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f8f9fa;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* ==========================================================================
+   2. MENU DE NAVEGAÇÃO (FIXO)
+   ========================================================================== */
+.menu{
+    width: 100%;
+    height: 80px;
+    background: #041e45;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 60px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.logo img{
+    height: 60px;
+    width: auto;
+}
+
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+.nav-links li a{
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    transition: color 0.3s ease;
+}
+
+.nav-links li a:hover{
+    color: #2b6dff;
+}
+
+/* ==========================================================================
+   3. ESTRUTURA DE CONTEÚDO GERAL
+   ========================================================================== */
+.conteudo{
+    padding-top: 140px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-left: 20px;
+    padding-right: 20px;
+    text-align: center; /* Centraliza os textos bases (h1, p) das páginas institucionais */
+}
+
+.conteudo h1{
+    color: #041e45;
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.conteudo p{
+    font-size: 18px;
+    color: #666666;
+    max-width: 700px;
+    margin: 0 auto 25px auto;
+} 
+/* --- Formatação do Rodapé --- */
+#footer {
+    width: 100%;
+    padding: 30px 0;
+    margin-top: 60px;
+    position: relative; /* Permite posicionar a seta em relação ao rodapé */
+    text-align: center;
+}
+
+#footer hr {
+    border: 0;
+    height: 1px;
+    background: #e0e0e0;
+    width: 100%;
+    margin: 0 auto 25px auto;
+}
+
+/* Posiciona a âncora fixada no lado direito */
+#anchor {
+    position: absolute;
+    right: 20px; /* Distância da borda direita */
+    bottom: 35px; /* Alinha verticalmente com o texto */
+}
+
+#anchor a {
+    text-decoration: none;
+    display: inline-block;
+}
+
+#footer h5 {
+    font-size: 14px;
+    color: #666666;
+    line-height: 1.6;
+    font-weight: 500;
+    margin: 0;
+    padding: 0 60px; /* Evita que o texto bata na seta em telas menores */
+}
+
+/* ==========================================================================
+   4. SEÇÃO HOME (index.html)
+   ========================================================================== */
+.home{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    margin-top: 40px;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.hometext{
+    flex: 1;
+    font-size: 18px;
+    color: #444444;
+    text-align: left; /* Garante que o texto da Home continue alinhado à esquerda */
+}
+
+.hometext p {
+    margin-bottom: 25px;
+}
+
+/* Botão Saiba Mais */
+.hometext .btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background: #2b6dff;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 16px;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(43, 109, 255, 0.3);
+}
+
+.hometext .btn:hover {
+    background: #041e45;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(4, 30, 69, 0.4);
+}
+
+.homeimage{
+    flex: 1;
+}
+
+.homeimage img{
+    width: 100%;
+    height: 400px;
+    object-fit: cover; 
+    border-radius: 8px;
+}
+
+/* ==========================================================================
+   5. SEÇÃO DE LISTA DE CARACTERÍSTICAS (caracteristicas.html) CENTRALIZADA
+   ========================================================================== */
+.lista-caracteristicas {
+    text-align: left;         /* Mantém as linhas alinhadas à esquerda dentro do bloco */
+    max-width: 650px;         /* Limita a largura para o bloco não ficar espalhado */
+    margin: 30px auto 50px auto; /* O 'auto' nas laterais centraliza o bloco inteiro na tela */
+    padding-left: 30px;       /* Cria recuo ideal para a numeração da lista ordenada */
+    font-size: 18px;
+    color: #444444;
+}
+
+.lista-caracteristicas li {
+    margin-bottom: 20px;      /* Espaçamento elegante entre os itens */
+}
+
+/* ==========================================================================
+   6. SEÇÃO SOBRE E IMAGEM CENTRALIZADA (sobre.html / caracteristicas.html)
+   ========================================================================== */
+.sobre {
+    margin-top: 80px;
+    padding: 60px 20px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+
+.sobreimage {
+    display: flex;          
+    justify-content: center; 
+    align-items: center;     
+    margin-top: 40px;        
+}
+
+.sobreimage img {
+    height: 350px;
+    width: 600px;
+    object-fit: cover;       
+    border-radius: 10px;     
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15); 
+}
+/* ==========================================================================
+   8. SEÇÃO DE CRÉDITOS (creditos.html)
+   ========================================================================== */
+.creditos-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+    flex-wrap: wrap; /* Garante que quebre linha em telas de celular */
+}
+
+.card-desenvolvedor {
+    background: #ffffff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    min-width: 280px;
+    border-top: 4px solid #2b6dff; /* Linha azul estilizada no topo do card */
+    /* Animação removida daqui */
+}
+
+.card-desenvolvedor h3 {
+    color: #041e45;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.card-desenvolvedor p {
+    font-size: 14px;
+    color: #888888;
+    margin: 0;
+}
+
